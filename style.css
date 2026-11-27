@@ -68,6 +68,6 @@ input {
   transition: border-color 0.5s;
 }
 
-input.focus {
-  border-color: red;
+input:focus {
+  border-color: blue;
 }
